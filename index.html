@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colors</title>
+  <style>
+    /* Basic Styles - Mobile First */
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f9f9f9;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    header,
+    footer {
+        background-color: #4A90E2;
+        color: white;
+        text-align: center;
+        padding: 1rem 0;
+    }
+
+    main {
+        padding: 1rem;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    h1,
+    h2 {
+        text-align: center;
+    }
+
+    /* Style for the individual color containers */
+    div {
+        background-color: white;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        margin: 1rem auto;
+        padding: 1rem;
+        width: 90%;
+        max-width: 350px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        text-align: center;
+    }
+
+    /* Image styles */
+    img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 4px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .label {
+        font-weight: bold;
+        margin-top: 0.5rem;
+        font-size: 1.2rem;
+        color: #555;
+    }
+
+    footer a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    /* ========== Media Queries ========== */
+
+    /* Query #1: Tablet View */
+    @media (min-width: 772px) {
+        main {
+            /* Use Flexbox to arrange children side-by-side */
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        div {
+            /* Set width for two columns */
+            width: 45%;
+            margin: 0;
+            /* Remove auto margin for flex items */
+        }
+
+        img {
+            width: 100%;
+            /* Set max height relative to viewport height */
+            max-height: 30vh;
+            /* Ensure image covers the area without distortion */
+            object-fit: cover;
+        }
+    }
+
+    /* Query #2: Large Screen / Desktop View */
+    @media (min-width: 998px) {
+        div {
+            /* Set width for three columns */
+            width: 30%;
+        }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1 id="top">Colors!</h1>
+  </header>
+
+  <main>
+    <h2>Basic Media Queries</h2>
+    <p>In this assignment you will add two media queries to the css file.</p>
+    <ul>
+      <li>The first media query should trigger at 772px and change the layout of the divs to be 45% of the viewport width. The images should have a maximum height of 30% of the viewport height.</li>
+
+      <li>The second media query should trigger at 998px and change the layout of the divs to be 30% of the viewport width.</li>
+    </ul>
+    <p>You will need to make additional changes to ensure that the divs appear next to each other and that the images are contained within the divs. Some of these properties include display, width and max-height.</p>
+
+    <div>
+      <img src="https://placehold.co/200x200/FF0000/FFFFFF?text=Red" alt="Red" width="200">
+      <p class="label">Red</p>
+    </div>
+    <div>
+      <img src="https://placehold.co/200x200/FFA500/FFFFFF?text=Orange" alt="Orange" width="200">
+      <p class="label">Orange</p>
+    </div>
+    <div>
+      <img src="https://placehold.co/200x200/FFFF00/000000?text=Yellow" alt="Yellow" width="200">
+      <p class="label">Yellow</p>
+    </div>
+    <div>
+      <img src="https://placehold.co/200x200/008000/FFFFFF?text=Green" alt="Green" width="200">
+      <p class="label">Green</p>
+    </div>
+    <div>
+      <img src="https://placehold.co/200x200/0000FF/FFFFFF?text=Blue" alt="Blue" width="200">
+      <p class="label">Blue</p>
+    </div>
+    <div>
+      <img src="https://placehold.co/200x200/4B0082/FFFFFF?text=Indigo" alt="Indigo" width="200">
+      <p class="label">Indigo</p>
+    </div>
+    <div>
+      <img src="https://placehold.co/200x200/800080/FFFFFF?text=Purple" alt="Purple" width="200">
+      <p class="label">Purple</p>
+    </div>
+    <div>
+      <img src="https://placehold.co/200x200/FFC0CB/000000?text=Pink" alt="Pink" width="200">
+      <p class="label">Pink</p>
+    </div>
+    <div>
+      <img src="https://placehold.co/200x200/FFFFFF/000000?text=White" alt="White" width="200">
+      <p class="label">White</p>
+    </div>
+
+  </main>
+
+  <footer>
+    <a href="#top">Jump to the Top</a>
+  </footer>
+</body>
+
+</html>
+
